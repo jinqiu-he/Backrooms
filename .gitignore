@@ -1,0 +1,12 @@
+build/
+screenshots/*.bmp
+*.exe
+*.obj
+*.lib
+*.pdb
+*.ilk
+*.tlog
+*.log
+diagnostic.txt
+CMakeCache.txt
+CMakeFiles/
